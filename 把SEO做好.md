@@ -44,7 +44,8 @@
 * 关联 同一主体的数据，关联到一起，填充页面内容。 按分类关联 按出品人关联 按书名关键词关联
 * 拆分 同一主体的数据，拆分成多套，覆盖不同关键字，同一本书，给出不同角度的不同信息 。。
 * 聚类  书聚类到小类，小类聚类到大类，看大类，展示不同的小类，细分。
-* 搜索  用搜索的方法，给长尾关键词构建大量页面 https://www.oschina.net/project/tag/130/search-engine?company=0&sort=favorite&tag=130&lang=0&recommend=false
+* 搜索  用搜索的方法，给长尾关键词构建大量页面 https://www.oschina.net/project/tag/130/search-engine?company=0&sort=favorite&tag=130&lang=0&recommend=false<br>
+
 如何更好地推荐好漫画，同时让内容看上去饱满起来，关键字覆盖多起来。
 
 ### 4、加一个与用户沟通的渠道。
